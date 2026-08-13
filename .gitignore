@@ -1,0 +1,26 @@
+*.log
+*.zip
+*.nupkg
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.vs/
+*.suo
+*.user
+
+# Local build homes created by Codex build passes
+.dotnet-home/
+.nuget-packages/
+.appdata/
+.localappdata/
+.agents/
+
+# Generated app build output
+**/bin/
+**/obj/
+**/publish/
+artifacts/
+TestResults/
